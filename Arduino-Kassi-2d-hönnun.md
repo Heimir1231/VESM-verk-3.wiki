@@ -9,7 +9,7 @@ Síðan fyrir kassann setti ég viðaukan(extention) á inkscape sem að heitir 
 
 **Vandamál:** Engin vandamál í bili.
 
-**Myndir af Kassanum og mælingum**
+**Myndir af lógó, Kassanum og mælingum**
 
 
 ![image](https://user-images.githubusercontent.com/70374577/98851749-a2a98600-244e-11eb-8e05-c0bc06b1f448.png)
