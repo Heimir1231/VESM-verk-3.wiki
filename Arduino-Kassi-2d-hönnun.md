@@ -10,15 +10,10 @@ Síðan fyrir kassann setti ég viðaukan(extention) á inkscape sem að heitir 
 **Vandamál:** Engin vandamál í bili.
 
 **Myndir af Kassanum og mælingum**
-**Logo**
+
+
 ![image](https://user-images.githubusercontent.com/70374577/98851749-a2a98600-244e-11eb-8e05-c0bc06b1f448.png)
 
-
-
-**Mælingar**
 ![image](https://user-images.githubusercontent.com/70374577/98851649-7a218c00-244e-11eb-9a0e-b50879028411.png)
 
-
-
-**Kassin með logói**
 ![image](https://user-images.githubusercontent.com/70374577/98851709-94f40080-244e-11eb-9a89-c03a984f079b.png)
