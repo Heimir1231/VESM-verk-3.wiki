@@ -17,3 +17,9 @@ Síðan fyrir kassann setti ég viðaukan(extention) á inkscape sem að heitir 
 ![image](https://user-images.githubusercontent.com/70374577/98851649-7a218c00-244e-11eb-9a0e-b50879028411.png)
 
 ![image](https://user-images.githubusercontent.com/70374577/98851709-94f40080-244e-11eb-9a89-c03a984f079b.png)
+
+**Myndir eftir prentun**
+
+![20201120_114420](https://user-images.githubusercontent.com/70374577/100898607-d8bfb000-34b8-11eb-949d-ed6a21cdf123.jpg)
+![20201120_114220](https://user-images.githubusercontent.com/70374577/100898623-deb59100-34b8-11eb-8cb3-e98b074d5fb5.jpg)
+
