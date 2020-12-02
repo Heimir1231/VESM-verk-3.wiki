@@ -7,7 +7,9 @@ Til þess að byrja á logóinu mínu valdi ég texta tólið og skrifaði, sí�
 Síðan fyrir kassann setti ég viðaukan(extention) á inkscape sem að heitir Tabbed Boxmaker. Síðan mældi ég brauðbrettið og arduino-ið og setti mælingarnar (Material Thickness: 3.1, length: 180 mm og width: 125 mm) inn á Boxmaker menu-inn og setti vegg til þess að skipta arduino-inu og brauðbrettinu, og síðan setti ég logo-ið sen að ég bjó til í 
  fyrra hluta verkefnis á kassan.
 
-**Vandamál:** Engin vandamál í bili.
+**Vandamál:** 
+* Eftir prentun voru festinganar sem að halda kassanum saman of þéttar þannig að ég pússaði það niður.
+* Síðan varð það lógóið sem að ég skar óvart alveg út. það átti bara að brenna línur.
 
 **Myndir af lógó, Kassanum og mælingum**
 
