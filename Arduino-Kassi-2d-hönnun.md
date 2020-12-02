@@ -11,7 +11,7 @@ Síðan fyrir kassann setti ég viðaukan(extention) á inkscape sem að heitir 
 * Eftir prentun voru festinganar sem að halda kassanum saman of þéttar þannig að ég pússaði það niður.
 * Síðan varð það lógóið sem að ég skar óvart alveg út. það átti bara að brenna línur.
 
-**Myndir af lógó, Kassanum og mælingum**
+**Myndir af lógó, Kassanum og mælingum fyrir prentun**
 
 
 ![image](https://user-images.githubusercontent.com/70374577/98851749-a2a98600-244e-11eb-8e05-c0bc06b1f448.png)
